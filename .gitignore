@@ -1,0 +1,16 @@
+node_modules
+dist
+coverage
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env
+*.log
+.DS_Store
+Thumbs.db
+backend/src/uploads/*
+!backend/src/uploads/.gitkeep
+.idea
+.vscode/*
+!.vscode/extensions.json

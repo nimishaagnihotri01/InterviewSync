@@ -1,0 +1,40 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-slate-50 font-body text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(circle at top right, rgba(31, 122, 224, 0.14), transparent 30%),
+      radial-gradient(circle at bottom left, rgba(255, 123, 84, 0.1), transparent 24%);
+    background-attachment: fixed;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-3xl border border-slate-200/80 bg-white/95 shadow-panel backdrop-blur dark:border-slate-800 dark:bg-slate-900/85;
+  }
+
+  .soft-grid {
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+    background-size: 30px 30px;
+  }
+}
+
